@@ -1,0 +1,1 @@
+![](https://files.slack.com/files-pri/T0A93M67M-F0AHR4LEQ/img_20150912_170224.jpg)
