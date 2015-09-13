@@ -22,15 +22,14 @@ Message: {
 
 ### События сокетов
 
-Имя события  | Параметры                       | Описание
--------------|---------------------------------|-------------------
-newUser      | {User} user                     | Добавление нового пользователя
-loginReq     | {String} uid                    | Запрос авторизации
-loginRes     | {User} user                     | Ответ на запрос `loginReq`
-sendMessage  | {Number} uid,<br> {String} text | Отправка сообщение
-message      | {Message} message               | Подтверждение о доставке сообщения на сервер
-getUser      | {User} user                     | Запрос на получение данных о другом пользователе
-user         | {User} user                     | Ответ на запрос `getUser`
-getRoomUsers |                                 | Запрос на получение списка всех пользователей в комнате
-roomUsers    | {User[]} users                  | Ответ на запрос `getRoomUsers`
-
+Имя события  | Параметры                                 | Описание
+-------------|-------------------------------------------|-------------------
+newUser      | {User}&nbsp;user                          | Добавление нового пользователя
+loginReq     | {String}&nbsp;uid                         | Запрос авторизации
+loginRes     | {User}&nbsp;user                          | Ответ на запрос `loginReq`
+sendMessage  | {Number}&nbsp;uid,<br> {String}&nbsp;text | Запрос на отправку сообщения
+message      | {Message}&nbsp;message                    | Ответ на запрос `sendMessage`
+getUser      | {User}&nbsp;user                          | Запрос на получение данных о другом пользователе
+user         | {User}&nbsp;user                          | Ответ на запрос `getUser`
+getRoomUsers |                                           | Запрос на получение списка всех пользователей в комнате
+roomUsers    | {User[]}&nbsp;users                       | Ответ на запрос `getRoomUsers`
