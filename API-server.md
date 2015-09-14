@@ -3,7 +3,7 @@
 ```js
 User: {
     // Идентификатор пользователя.
-    uid: {Number},
+    uid: {String},
     // Имя пользователя.
     name: {String},
     // Путь к аватару пользователя.
@@ -11,8 +11,10 @@ User: {
 }
 
 Message: {
+    // Идентификатор сообщения.
+    mid: {String},
     // Идентификатор автора.
-    uid: {Number},
+    uid: {String},
     // Текст сообщения.
     text: {String},
     // Время, когда сообщение было доставлено на сервер.
@@ -29,6 +31,8 @@ loginReq     | {String}&nbsp;uid                         | Запрос авто
 loginRes     | {User}&nbsp;user                          | Ответ на запрос `loginReq`
 sendMessage  | {Number}&nbsp;uid,<br> {String}&nbsp;text | Запрос на отправку сообщения
 message      | {Message}&nbsp;message                    | Ответ на запрос `sendMessage`
+readMessage  | {Message}&nbsp;message                    | Запрос на смену статуса сообщения на 'прочитано'`
+messageRead  | {Message}&nbsp;message                    | Ответ на запрос `readMessage`
 getUser      | {User}&nbsp;user                          | Запрос на получение данных о другом пользователе
 user         | {User}&nbsp;user                          | Ответ на запрос `getUser`
 getRoomUsers |                                           | Запрос на получение списка всех пользователей в комнате
