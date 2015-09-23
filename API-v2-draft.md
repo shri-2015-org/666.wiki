@@ -35,3 +35,5 @@
 Поддержка клиентом: :no_entry_sign:  
 Поддержка сервером: :question:  
 Описание: __?__  
+
+### Не все события перенесены из https://github.com/shri-2015-org/666/wiki/API-server
