@@ -41,3 +41,12 @@
 Описание: __?__  
 
 ### Не все события перенесены из https://github.com/shri-2015-org/666/wiki/API-server
+
+Не хватает:
+* sendMessage
+* readMessage
+* messageRead
+* getUser
+* user
+* getRoomUsers
+* roomUsers
