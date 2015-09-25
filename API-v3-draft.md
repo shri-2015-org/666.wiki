@@ -7,6 +7,30 @@
 * :no_entry_sign: -- Поддержки нет
 * :exclamation: -- Есть какая-то проблема (должно быть описание)
 
+## `public`
+Сообщения, приходящие от сервера всем кто присоединился. Имена socket.io событий нужно начинать с `public:`
+
+Пример: `public:topRooms`.
+
+#### `topRooms`
+Обновление топа. 
+
+Данные:
+```
+{
+	rooms: [{
+		roomID: string,
+		name: string,
+		count: number,
+		rating: number,
+	}],
+}
+```  
+
+Поддержка клиентом | Поддержка сервером
+--- | ---
+:no_entry_sign: | :no_entry_sign:  
+
 ## `roomcast`
 Сообщения, приходящие от сервера всем в комнате. Имена socket.io событий нужно начинать с `roomcast:`
 
@@ -18,9 +42,11 @@
 Данные:
 ```
 {
-	text: string,
 	roomID: string,
 	userID: string,
+	messageID: string,
+	text: string,
+	time: number,
 }
 ```  
 
@@ -71,6 +97,39 @@
 		userID: string,
 		avatar: string,
 		nick: string,
+	}
+}
+```
+
+Поддержка клиентом | Поддержка сервером
+--- | ---
+:no_entry_sign: | :no_entry_sign:  
+
+
+#### `message`
+* Я хотел бы отправить сообщение комнате X.
+* Да, пожалуйста. Ваше сообщение успешно добавленно.
+
+Данные запроса:
+```
+{
+	roomID: string,
+	userID: string,
+	text: string,
+	time: string,
+}  
+```
+ 
+Данные ответа: 
+```
+{
+	status: 'OK' || 'ERROR'
+	data: {
+		roomID: string,
+		userID: string,
+		messageID: string,
+		text: string,
+		time: number,
 	}
 }
 ```
