@@ -21,7 +21,7 @@
 	rooms: [{
 		roomID: string,
 		name: string,
-		count: number,
+		users: number,
 		rating: number,
 	}],
 }
