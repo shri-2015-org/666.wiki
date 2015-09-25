@@ -66,7 +66,7 @@
 Данные ответа: 
 ```
 {
-	status: [ 'OK' | 'ERROR' ]
+	status: 'OK' || 'ERROR'
 	data: {
 		userID: string,
 		avatar: string,
