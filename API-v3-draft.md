@@ -66,9 +66,12 @@
 Данные ответа: 
 ```
 {
-	userID: string,
-	avatar: string,
-	nick: string,
+	status: [ 'OK' | 'ERROR' ]
+	data: {
+		userID: string,
+		avatar: string,
+		nick: string,
+	}
 }
 ```
 
