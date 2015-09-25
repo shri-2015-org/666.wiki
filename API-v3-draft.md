@@ -107,12 +107,19 @@
 Данные ответа: 
 ```
 {
-	status: 'OK' || 'ERROR',
+	status: 'OK',
 	data: {
 		userID: string,
 		avatar: string,
 		nick: string,
 	}
+}
+
+/* или */
+
+{
+	status: 'ERROR',
+	description: string,
 }
 ```
 
@@ -135,7 +142,14 @@
 Данные ответа: 
 ```
 {
-	status: 'OK' || 'ERROR',
+	status: 'OK',
+}
+
+/* или */
+
+{
+	status: 'ERROR',
+	description: string,
 }
 ```
 
@@ -161,7 +175,7 @@
 Данные ответа: 
 ```
 {
-	status: 'OK' || 'ERROR',
+	status: 'OK',
 	data: {
 		roomID: string,
 		userID: string,
@@ -169,6 +183,13 @@
 		text: string,
 		time: number,
 	}
+}
+
+/* или */
+
+{
+	status: 'ERROR',
+	description: string,
 }
 ```
 
