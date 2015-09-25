@@ -63,7 +63,22 @@
 	roomID: string,
 	userID: string,
 	avatar: string,
-	nick: string
+	nick: string,
+}
+```  
+
+Поддержка клиентом | Поддержка сервером
+--- | ---
+:no_entry_sign: | :no_entry_sign:  
+
+#### `leaveUser`
+Пользователь нас покинул.
+
+Данные:
+```
+{
+	roomID: string,
+	userID: string,
 }
 ```  
 
@@ -92,12 +107,35 @@
 Данные ответа: 
 ```
 {
-	status: 'OK' || 'ERROR'
+	status: 'OK' || 'ERROR',
 	data: {
 		userID: string,
 		avatar: string,
 		nick: string,
 	}
+}
+```
+
+Поддержка клиентом | Поддержка сервером
+--- | ---
+:no_entry_sign: | :no_entry_sign:  
+
+
+#### `leaveRoom`
+* Я хотел бы отсоединиться от комнаты X.
+* Да, пожалуйста. О Вас там забыли.
+
+Данные запроса:
+```
+{
+	roomID: string,
+}  
+```
+ 
+Данные ответа: 
+```
+{
+	status: 'OK' || 'ERROR',
 }
 ```
 
@@ -123,7 +161,7 @@
 Данные ответа: 
 ```
 {
-	status: 'OK' || 'ERROR'
+	status: 'OK' || 'ERROR',
 	data: {
 		roomID: string,
 		userID: string,
