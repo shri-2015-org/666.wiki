@@ -114,6 +114,12 @@
 		secret: string,
 		avatar: string,
 		nick: string,
+		users: [{
+			roomID: string,
+			userID: string,
+			avatar: string,
+			nick: string,
+		}],
 	}
 }
 
