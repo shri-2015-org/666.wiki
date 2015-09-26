@@ -159,6 +159,7 @@
 
 {
 	status: 'ERROR',
+	exchangeID: string,
 	description: string,
 }
 ```
@@ -175,11 +176,14 @@
 Данные запроса:
 ```
 {
-	roomID: string,
-	userID: string,
-	secret: string,
-	text: string,
-	time: string,
+	exchangeID: string,
+	data: {
+		roomID: string,
+		userID: string,
+		secret: string,
+		text: string,
+		time: number,
+	}
 }  
 ```
  
@@ -187,6 +191,7 @@
 ```
 {
 	status: 'OK',
+	exchangeID: string,
 	data: {
 		roomID: string,
 		userID: string,
@@ -200,6 +205,7 @@
 
 {
 	status: 'ERROR',
+	exchangeID: string,
 	description: string,
 }
 ```
