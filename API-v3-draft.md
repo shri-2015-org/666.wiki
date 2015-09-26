@@ -89,7 +89,7 @@
 ## `exchange`
 
 Пары запрос-ответ. Клиент делает запрос, сервер отвечает только ему.
-Имена socket.io событий нужно начинать с `client-request:` для запросов, `server-reply:` для ответов.
+Имена socket.io событий нужно начинать с `client-request:` для запросов, `server-response:` для ответов.
 
 Пример: `client-request:joinRoom`.
 
