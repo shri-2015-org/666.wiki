@@ -113,11 +113,14 @@
 	exchangeID: string,
 	status: 'OK',
 	data: {
-		roomID: string,
-		userID: string,
+		login: {
+			userID: string,	 
+			avatar: string,  
+			nick: string,  
+		},
 		secret: string,
-		avatar: string,
-		nick: string,
+		roomID: string,
+		name: string,
 		users: [{
 			roomID: string,
 			userID: string,
