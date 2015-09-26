@@ -119,14 +119,16 @@
 			nick: string, 
 			secret: string,  
 		},
-		roomID: string,
-		name: string,
-		users: [{
+		room: {
 			roomID: string,
-			userID: string,
-			avatar: string,
-			nick: string,
-		}],
+			name: string,
+			users: [{
+				roomID: string,
+				userID: string,
+				avatar: string,
+				nick: string,
+			}],
+		},
 	}
 }
 
