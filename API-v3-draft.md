@@ -109,6 +109,7 @@
 {
 	status: 'OK',
 	data: {
+		roomID: string,
 		userID: string,
 		avatar: string,
 		nick: string,
