@@ -143,9 +143,12 @@
 Данные запроса:
 ```
 {
-	roomID: string,
-	userID: string,
-	secret: string,
+	exchangeID: string,
+	data: {
+		roomID: string,
+		userID: string,
+		secret: string,
+	},
 }  
 ```
  
@@ -153,6 +156,7 @@
 ```
 {
 	status: 'OK',
+	exchangeID: string,
 }
 
 /* или */
