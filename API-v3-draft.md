@@ -111,6 +111,7 @@
 	data: {
 		roomID: string,
 		userID: string,
+		secret: string,
 		avatar: string,
 		nick: string,
 	}
@@ -137,6 +138,8 @@
 ```
 {
 	roomID: string,
+	userID: string,
+	secret: string,
 }  
 ```
  
@@ -168,6 +171,7 @@
 {
 	roomID: string,
 	userID: string,
+	secret: string,
 	text: string,
 	time: string,
 }  
