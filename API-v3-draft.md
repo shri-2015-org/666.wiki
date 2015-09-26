@@ -94,19 +94,23 @@
 Пример: `client-request:joinRoom`.
 
 #### `joinRoom`
-* Я хотел бы присоединиться к комнате X или рандом.
-* Да, пожалуйста. Вас там будут знать как Y.
+* Я хотел бы присоединиться к комнате roomID / к случайной комнате (null).
+* Да, пожалуйста. Вас там будут знать как userID.
 
 Данные запроса:
 ```
 {
-	roomID: string || null,
+	exchangeID: string,
+	data: {
+		roomID: string || null,
+	},
 }  
 ```
  
 Данные ответа: 
 ```
 {
+	exchangeID: string,
 	status: 'OK',
 	data: {
 		roomID: string,
@@ -126,6 +130,7 @@
 /* или */
 
 {
+	exchangeID: string,
 	status: 'ERROR',
 	description: string,
 }
@@ -137,7 +142,7 @@
 
 
 #### `leaveRoom`
-* Я хотел бы отсоединиться от комнаты X.
+* Я хотел бы отсоединиться от комнаты roomID.
 * Да, пожалуйста. О Вас там забыли.
 
 Данные запроса:
@@ -155,15 +160,15 @@
 Данные ответа: 
 ```
 {
-	status: 'OK',
 	exchangeID: string,
+	status: 'OK',
 }
 
 /* или */
 
 {
-	status: 'ERROR',
 	exchangeID: string,
+	status: 'ERROR',
 	description: string,
 }
 ```
@@ -174,7 +179,7 @@
 
 
 #### `message`
-* Я хотел бы отправить сообщение комнате X.
+* Я хотел бы отправить сообщение комнате roomID.
 * Да, пожалуйста. Ваше сообщение успешно добавленно.
 
 Данные запроса:
@@ -194,8 +199,8 @@
 Данные ответа: 
 ```
 {
-	status: 'OK',
 	exchangeID: string,
+	status: 'OK',
 	data: {
 		roomID: string,
 		userID: string,
@@ -208,8 +213,8 @@
 /* или */
 
 {
-	status: 'ERROR',
 	exchangeID: string,
+	status: 'ERROR',
 	description: string,
 }
 ```
